@@ -1,0 +1,18 @@
+[
+  {
+    "name": "Beach Paradise",
+    "length": "7 nights",
+    "resort": "Ocean View Resort",
+    "perPerson": 1200,
+    "image": "images/sea-sound.jpg",
+    "description": "Enjoy a relaxing beach getaway."
+  },
+  {
+    "name": "Mountain Adventure",
+    "length": "5 nights",
+    "resort": "High Peak Lodge",
+    "perPerson": 900,
+    "image": "images/kayak.jpg",
+    "description": "Explore mountains and nature."
+  }
+]

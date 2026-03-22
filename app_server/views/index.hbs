@@ -1,3 +1,4 @@
+<h1 style="color:red;">THIS IS HBS PAGE</h1>
 <!DOCTYPE html>
 <!-- Website template by freewebsitetemplates.com -->
 <html>
@@ -11,12 +12,12 @@
 		<div id="page">
 			<div id="header">
 				<div id="logo">
-					<a href="index.html"><img src="images/logo.png" alt="LOGO" height="100" width="200"></a>
+					<a href="/"><img src="images/logo.png" alt="LOGO" height="100" width="200"></a>
 				</div>
 				<div id="navigation">
 					<ul>
 						<li class="selected">
-							<a href="index.html">Home</a>
+							<a href="/">Home</a>
 						</li>
 						<li>
 							<a href="travel.html">Travel</a>
@@ -51,22 +52,19 @@
 					<div class="box">
 						<div>
 							<div>
-								<h3>Latest Blog</h3>
+								<h3>Available Trips</h3>
 								<ul>
+									{{#each trips}}
 									<li>
-										<h4><a href="news.html">2023 Best Beaches Contest Winners</a></h4>
-										<span>April 02, 2023</span>
-										<p>
-											Integer magna leo, posuere et dignissim vitae, porttitor at odio. Pellentesque a metus nec magna placerat volutpat. Nunc nisi mi, elementum sit amet...
-										</p>
+										<h4>{{name}}</h4>
+										<span>{{length}}</span>
+										<p>{{description}}</p>
+										<p> Resort: {{resort}}</p>
+										<p> Price: ${{perPerson}}</p>
+										<img src="{{image}}" alt="{{name}}" style="width:200px;">
 									</li>
-									<li>
-										<h4><a href="news.html">Top 10 Diving Spots</a></h4>
-										<span>May 29, 2023</span>
-										<p>
-											Maecenas scelerisque odio quis arcu fringilla malesuada. Nulla facilisi. In libero nulla, fermentum ut pretium ac, pharetra et eros...
-										</p>
-									</li>
+									{{/each}}
+									
 								</ul>
 							</div>
 						</div>
@@ -76,7 +74,7 @@
 							<div>
 								<h3>Testimonials</h3>
 								<p>
-									“In hac habitasse platea dictumst. Integer purus justo, egestas eu consectetur eu, cursus in tortor. Quisque nec nunc ac mi ultrices iaculis. Aenean quis elit mauris, nec vestibulum lorem.” <span>- <a href="index.html">Juan De La Cruz</a></span>
+									“In hac habitasse platea dictumst. Integer purus justo, egestas eu consectetur eu, cursus in tortor. Quisque nec nunc ac mi ultrices iaculis. Aenean quis elit mauris, nec vestibulum lorem.” <span>- <a href="/">Juan De La Cruz</a></span>
 								</p>
 							</div>
 						</div>
@@ -99,7 +97,7 @@
 			<div>
 				<ul class="navigation">
 					<li class="active">
-						<a href="index.html">Home</a>
+						<a href="/">Home</a>
 					</li>
 					<li>
 						<a href="travel.html">Travel</a>
