@@ -9,3 +9,8 @@ router.put('/trips/:tripId', ctrlTrips.tripsUpdate);
 router.delete('/trips/:tripId', ctrlTrips.tripsDelete);
 
 module.exports = router;
+
+const ctrlAuth = require('../controllers/authentication');
+
+router.post('/register', ctrlAuth.register);
+router.post('/login', ctrlAuth.login);
